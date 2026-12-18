@@ -46,4 +46,7 @@ urlpatterns = [
         RecoveryUpdateDetailView.as_view(),
         name="recovery-update-detail",
     ),
+    path(
+        "api/patients/", include("apps.patients.urls")
+        ),
 ]
